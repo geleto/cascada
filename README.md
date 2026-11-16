@@ -9,6 +9,8 @@ Cascada is a data-orchestration engine for JavaScript and TypeScript application
 
 Requires Node.js 24 or later. Browser use requires native ESM, top-level await, and `Error.isError`.
 
+Browser bundlers select the package's `browser` export automatically. Import from `cascada-engine` as usual; the browser entry uses the existing browser environment and WebLoader, with no Node filesystem loader. Relative includes resolve logical loader paths. Configure a WebLoader or an application loader for external templates and scripts.
+
 Cascada is designed to make complex asynchronous workflows clear and low-boilerplate. It comes in two flavors sharing the same powerful execution model:
 
 - [CascadaScript](https://geleto.github.io/cascada-script/) - A clean, Python- and JavaScript-like scripting language for orchestrating APIs, databases, and LLM calls

@@ -33,6 +33,7 @@ await import('../loader-acquisition.js');
 await import('../loader-composition.js');
 await import('../loader-cache-policy.js');
 await import('../loader-events.js');
+await import('../loader-listeners.js');
 await import('../loader-lifecycle.js');
 await import('../loader-not-found.js');
 await import('../loader-origin-runtime.js');

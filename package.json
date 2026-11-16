@@ -13,8 +13,9 @@
   },
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "types": "./dist/types/index.d.ts"
+      "types": "./dist/types/index.d.ts",
+      "browser": "./dist/browser/index.js",
+      "import": "./dist/index.js"
     },
     "./precompiled": {
       "import": "./dist/precompiled/index.js",
@@ -109,5 +110,10 @@
   ],
   "bugs": {
     "url": "https://github.com/geleto/cascada/issues"
+  },
+  "browser": {
+    "./dist/index.js": "./dist/browser/index.js",
+    "events": "./dist/browser/events.js",
+    "path": "./dist/browser/path.js"
   }
 }

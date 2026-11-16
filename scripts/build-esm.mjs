@@ -21,6 +21,7 @@ const rootFiles = [
 ];
 
 const directories = [
+  'browser',
   'builtins',
   'compiler',
   'environment',
